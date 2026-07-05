@@ -1,0 +1,9 @@
+IT Support Policy
+
+The IT helpdesk handles laptop hardware issues, software installation requests, VPN access, and password resets. Standard tickets are resolved within 2 business days; tickets marked "urgent" (production outage or complete loss of device access) are resolved within 4 working hours.
+
+Password resets for company accounts require identity verification through the employee's registered email or manager confirmation. Self-service password reset is available through the company SSO portal for accounts that have security questions configured.
+
+Employees requesting new software must specify a business justification; approval from the reporting manager is required for licensed software costing more than $50 per year.
+
+Lost or stolen devices must be reported to IT security within 24 hours so the device can be remotely wiped and access revoked.

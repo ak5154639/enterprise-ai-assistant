@@ -1,0 +1,26 @@
+{
+  "E1001": {
+    "name": "Priya Sharma",
+    "department": "Engineering",
+    "role": "Senior Backend Engineer",
+    "leave_balance_days": 12,
+    "manager": "Rohit Verma",
+    "email": "priya.sharma@company.com"
+  },
+  "E1002": {
+    "name": "Arjun Mehta",
+    "department": "Sales",
+    "role": "Account Executive",
+    "leave_balance_days": 8,
+    "manager": "Neha Kapoor",
+    "email": "arjun.mehta@company.com"
+  },
+  "E1003": {
+    "name": "Sara Khan",
+    "department": "Human Resources",
+    "role": "HR Business Partner",
+    "leave_balance_days": 15,
+    "manager": "Vikram Singh",
+    "email": "sara.khan@company.com"
+  }
+}
